@@ -1,0 +1,52 @@
+{
+  "company": {
+    "name": "Acme Corp",
+    "founded": 1990,
+    "departments": [
+      {
+        "name": "Engineering",
+        "head": "Alice Smith",
+        "employees": [
+          {"id": 1, "name": "Bob Johnson", "role": "Senior Developer", "skills": ["Python", "JavaScript", "Go"]},
+          {"id": 2, "name": "Carol White", "role": "DevOps Engineer", "skills": ["Docker", "Kubernetes", "AWS"]},
+          {"id": 3, "name": "David Brown", "role": "Junior Developer", "skills": ["Python", "React"]}
+        ],
+        "budget": 500000
+      },
+      {
+        "name": "Marketing",
+        "head": "Eve Davis",
+        "employees": [
+          {"id": 4, "name": "Frank Miller", "role": "Marketing Manager", "skills": ["SEO", "Content Strategy"]},
+          {"id": 5, "name": "Grace Lee", "role": "Social Media Specialist", "skills": ["Social Media", "Analytics"]}
+        ],
+        "budget": 200000
+      },
+      {
+        "name": "Sales",
+        "head": "Henry Wilson",
+        "employees": [
+          {"id": 6, "name": "Ivy Chen", "role": "Sales Director", "skills": ["B2B Sales", "Negotiation"]},
+          {"id": 7, "name": "Jack Taylor", "role": "Account Executive", "skills": ["CRM", "Cold Calling"]}
+        ],
+        "budget": 300000
+      }
+    ],
+    "locations": {
+      "headquarters": {
+        "city": "San Francisco",
+        "country": "USA",
+        "address": "123 Tech Street"
+      },
+      "branches": [
+        {"city": "New York", "country": "USA"},
+        {"city": "London", "country": "UK"},
+        {"city": "Tokyo", "country": "Japan"}
+      ]
+    }
+  },
+  "metadata": {
+    "lastUpdated": "2024-01-15T10:30:00Z",
+    "version": "2.1"
+  }
+}

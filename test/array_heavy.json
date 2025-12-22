@@ -1,0 +1,34 @@
+{
+  "dataset": "user_activity",
+  "generated_at": "2024-01-20T15:00:00Z",
+  "total_records": 100,
+  "records": [
+    {"user_id": "u001", "action": "login", "timestamp": "2024-01-20T08:00:00Z", "metadata": {"ip": "192.168.1.1", "device": "desktop"}},
+    {"user_id": "u002", "action": "purchase", "timestamp": "2024-01-20T08:05:00Z", "metadata": {"ip": "192.168.1.2", "device": "mobile", "amount": 99.99}},
+    {"user_id": "u001", "action": "view_product", "timestamp": "2024-01-20T08:10:00Z", "metadata": {"ip": "192.168.1.1", "device": "desktop", "product_id": "p123"}},
+    {"user_id": "u003", "action": "login", "timestamp": "2024-01-20T08:15:00Z", "metadata": {"ip": "192.168.1.3", "device": "tablet"}},
+    {"user_id": "u002", "action": "logout", "timestamp": "2024-01-20T08:20:00Z", "metadata": {"ip": "192.168.1.2", "device": "mobile"}},
+    {"user_id": "u004", "action": "signup", "timestamp": "2024-01-20T08:25:00Z", "metadata": {"ip": "192.168.1.4", "device": "desktop", "referrer": "google"}},
+    {"user_id": "u001", "action": "add_to_cart", "timestamp": "2024-01-20T08:30:00Z", "metadata": {"ip": "192.168.1.1", "device": "desktop", "product_id": "p123"}},
+    {"user_id": "u003", "action": "view_product", "timestamp": "2024-01-20T08:35:00Z", "metadata": {"ip": "192.168.1.3", "device": "tablet", "product_id": "p456"}},
+    {"user_id": "u001", "action": "purchase", "timestamp": "2024-01-20T08:40:00Z", "metadata": {"ip": "192.168.1.1", "device": "desktop", "amount": 149.99}},
+    {"user_id": "u004", "action": "login", "timestamp": "2024-01-20T08:45:00Z", "metadata": {"ip": "192.168.1.4", "device": "desktop"}},
+    {"user_id": "u005", "action": "login", "timestamp": "2024-01-20T09:00:00Z", "metadata": {"ip": "192.168.1.5", "device": "mobile"}},
+    {"user_id": "u003", "action": "purchase", "timestamp": "2024-01-20T09:05:00Z", "metadata": {"ip": "192.168.1.3", "device": "tablet", "amount": 29.99}},
+    {"user_id": "u005", "action": "view_product", "timestamp": "2024-01-20T09:10:00Z", "metadata": {"ip": "192.168.1.5", "device": "mobile", "product_id": "p789"}},
+    {"user_id": "u002", "action": "login", "timestamp": "2024-01-20T09:15:00Z", "metadata": {"ip": "192.168.1.2", "device": "desktop"}},
+    {"user_id": "u001", "action": "logout", "timestamp": "2024-01-20T09:20:00Z", "metadata": {"ip": "192.168.1.1", "device": "desktop"}}
+  ],
+  "summary": {
+    "unique_users": 5,
+    "total_actions": 15,
+    "action_breakdown": {
+      "login": 5,
+      "logout": 2,
+      "purchase": 3,
+      "view_product": 3,
+      "add_to_cart": 1,
+      "signup": 1
+    }
+  }
+}
