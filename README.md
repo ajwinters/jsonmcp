@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ajwinters-jsonmcp-badge.png)](https://mseep.ai/app/ajwinters-jsonmcp)
+
 # jsonmcp
 
 MCP server for inspecting JSON files without loading full content into context. Helps LLMs work with large JSON files by providing structure, keys, and targeted queries.
